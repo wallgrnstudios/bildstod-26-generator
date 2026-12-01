@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T16:00:59.680231+00:00",
+  "checked_at": "2026-12-01T16:01:18.101492+00:00",
   "coverage": {
     "enabled": 977,
     "with_image": 977,
@@ -21,12 +21,12 @@
     },
     "Suggest image metadata": {
       "id": 46685996958,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-01T16:00:44Z",
-      "updated_at": "2026-12-01T16:00:50Z",
+      "updated_at": "2026-12-01T16:01:01Z",
       "html_url": "https://github.com/wallgrnstudios/bildstod-26-generator/actions/runs/46685996958",
-      "last_success_at": "2026-12-01T06:11:06Z"
+      "last_success_at": "2026-12-01T16:01:01Z"
     }
   },
   "reworks": [
