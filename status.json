@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T18:17:09.160081+00:00",
+  "checked_at": "2026-12-16T21:26:04.393149+00:00",
   "coverage": {
     "enabled": 977,
     "with_image": 977,
@@ -20,13 +20,13 @@
       "last_success_at": "2026-12-16T17:10:33Z"
     },
     "Suggest image metadata": {
-      "id": 49855637112,
+      "id": 49908674228,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-16T17:10:36Z",
-      "updated_at": "2026-12-16T17:10:51Z",
-      "html_url": "https://github.com/wallgrnstudios/bildstod-26-generator/actions/runs/49855637112",
-      "last_success_at": "2026-12-16T17:10:51Z"
+      "created_at": "2026-12-16T21:25:17Z",
+      "updated_at": "2026-12-16T21:25:35Z",
+      "html_url": "https://github.com/wallgrnstudios/bildstod-26-generator/actions/runs/49908674228",
+      "last_success_at": "2026-12-16T21:25:35Z"
     }
   },
   "reworks": [
