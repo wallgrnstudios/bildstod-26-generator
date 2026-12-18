@@ -1,10 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T23:24:04.121904+00:00",
+  "checked_at": "2026-12-18T23:31:01.030690+00:00",
   "coverage": {
-    "enabled": 977,
+    "enabled": 985,
     "with_image": 977,
-    "pending": [],
+    "pending": [
+      "FSK_38_01",
+      "FSK_38_02",
+      "FSK_38_03",
+      "FSK_38_04",
+      "FSK_38_05",
+      "FSK_38_06",
+      "FSK_38_07",
+      "FSK_38_08"
+    ],
     "failed": [],
     "suppressed": 156,
     "reworks_unknown": 0
