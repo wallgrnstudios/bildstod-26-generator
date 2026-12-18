@@ -31,9 +31,36 @@ def read_url(url):
     return data
 
 
+def worker_heads():
+    # One request snapshots all worker refs before the parallel index reads.
+    refs = {f'refs/heads/generated-flux-worker-{n}': n for n in range(8)}
+    command = ['git', 'ls-remote', '--heads', REMOTE, *refs]
+    for attempt in range(3):
+        try:
+            output = subprocess.check_output(command, text=True, timeout=25)
+            break
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+            if attempt == 2:
+                raise
+            delay = 2 ** (attempt + 1)
+            print(f'Worker refs unavailable; retrying in {delay}s', flush=True)
+            time.sleep(delay)
+    heads = {}
+    for line in output.splitlines():
+        sha, ref = line.split()
+        if ref in refs and re.fullmatch(r'[0-9a-f]{40}', sha):
+            heads[refs[ref]] = sha
+    if len(heads) != len(refs):
+        missing = ', '.join(ref for ref, n in refs.items() if n not in heads)
+        raise ValueError(f'Missing worker refs: {missing}')
+    return heads
+
+
 def load_candidates():
+    heads = worker_heads()
+
     def worker(n):
-        head = subprocess.check_output(['git','ls-remote',REMOTE,f'refs/heads/generated-flux-worker-{n}'],text=True).split()[0]
+        head = heads[n]
         index = json.loads(read_url(f'{REPO}/{head}/data/{PROFILE}/candidates.json'))
         result=[]
         for item in index['candidates']:

@@ -31,13 +31,25 @@ jobs:
       - run: python -m bildstod.operations
       - name: Publish public status only
         run: |
+          retry_git() {
+            local attempt result
+            for attempt in 1 2 3; do
+              if timeout 35s git "$@"; then return 0; else result=$?; fi
+              if [ "$attempt" -eq 3 ]; then return "$result"; fi
+              echo "Git status publication attempt $attempt failed; retrying" >&2
+              sleep "$((attempt * 2))"
+            done
+          }
+
           gh auth setup-git
           git init .report
           git -C .report config user.name 'Bildstöd operations'
           git -C .report config user.email 'bildstod-generator@users.noreply.github.com'
           git -C .report remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
-          if git ls-remote --exit-code --heads "https://github.com/${GITHUB_REPOSITORY}.git" operations-status; then
-            git -C .report fetch --depth=1 origin operations-status
+          status_ref=$(retry_git -C .report ls-remote --heads origin refs/heads/operations-status)
+          # Only a successful empty lookup means the branch does not exist.
+          if [ -n "$status_ref" ]; then
+            retry_git -C .report fetch --depth=1 origin operations-status
             git -C .report checkout -B operations-status FETCH_HEAD
           else
             git -C .report checkout --orphan operations-status
@@ -46,5 +58,5 @@ jobs:
           git -C .report add status.json
           if ! git -C .report diff --cached --quiet; then
             git -C .report commit -m 'Refresh measured generation and quality status'
-            git -C .report push origin HEAD:operations-status
+            retry_git -C .report push origin HEAD:operations-status
           fi

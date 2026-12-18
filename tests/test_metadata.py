@@ -1,6 +1,8 @@
 import json
+import subprocess
+from unittest.mock import patch
 import unittest
-from bildstod.metadata import analyze_questions,choice,human_expected,select_batch,make_analyzer
+from bildstod.metadata import analyze_questions,choice,human_expected,select_batch,make_analyzer,worker_heads
 
 class MetadataTests(unittest.TestCase):
     def test_short_answers_and_object_contradiction(self):
@@ -28,3 +30,23 @@ class MetadataTests(unittest.TestCase):
     def test_no_local_model_loading(self):
         with self.assertRaises(RuntimeError):
             make_analyzer({})
+
+    def test_worker_refs_use_one_lookup_and_recover_from_timeout(self):
+        refs = '\n'.join(f'{n:040x}\trefs/heads/generated-flux-worker-{n}' for n in range(8))
+        with patch('bildstod.metadata.subprocess.check_output', side_effect=[
+            subprocess.TimeoutExpired('git', 25), refs,
+        ]) as lookup, patch('bildstod.metadata.time.sleep') as sleep:
+            self.assertEqual(worker_heads(), {n: f'{n:040x}' for n in range(8)})
+        self.assertEqual(lookup.call_count, 2)
+        self.assertEqual(len(lookup.call_args.args[0][-8:]), 8)
+        sleep.assert_called_once_with(2)
+
+    def test_worker_ref_failure_is_bounded_and_missing_refs_are_not_empty_data(self):
+        with patch('bildstod.metadata.subprocess.check_output', return_value=''), \
+             self.assertRaisesRegex(ValueError, 'Missing worker refs'):
+            worker_heads()
+        with patch('bildstod.metadata.subprocess.check_output', side_effect=
+                   subprocess.CalledProcessError(128, 'git')) as lookup, \
+             patch('bildstod.metadata.time.sleep'), self.assertRaises(subprocess.CalledProcessError):
+            worker_heads()
+        self.assertEqual(lookup.call_count, 3)
