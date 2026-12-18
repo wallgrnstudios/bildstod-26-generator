@@ -25025,5 +25025,205 @@
     "reference_conditioning": false,
     "style_family": "color_focus_v1",
     "composition_family": "close_readable_v1"
+  },
+  {
+    "id": "FSK_38_01",
+    "text_sv": "sittunderlag",
+    "symbol_type": "object",
+    "meaning_sv": "Vikbart sittunderlag för utflykt",
+    "visual_prompt_en": "One bright teal folding foam sitting pad for outdoor use, partly unfolded, with three broad panels and two flexible fold lines. The whole compact pad is visible.",
+    "must_show_sv": [
+      "Tre skumpaneler med tydliga viklinjer",
+      "Stort tydligt motiv med naturlig färg"
+    ],
+    "must_not_show_sv": [
+      "Ingen stol eller stor liggmatta",
+      "Text, logotyper eller dekorativ miljö"
+    ],
+    "contrast_terms_sv": [
+      "gymnastikmatta"
+    ],
+    "review_status": "draft",
+    "generation_enabled": true,
+    "generation_priority": -3,
+    "category": "utemiljö",
+    "reference_conditioning": false,
+    "style_family": "color_focus_v1",
+    "composition_family": "close_readable_v1"
+  },
+  {
+    "id": "FSK_38_02",
+    "text_sv": "snuttefilt",
+    "symbol_type": "object",
+    "meaning_sv": "Liten mjuk snuttefilt med ett kaninhuvud i ena hörnet",
+    "visual_prompt_en": "One small pale blue square baby comfort cloth with a little sewn plush rabbit head and two floppy ears attached at one corner. Cloth spread flat, entire square visible.",
+    "must_show_sv": [
+      "Liten tygkvadrat med fastsytt mjukt kaninhuvud",
+      "Stort tydligt motiv med naturlig färg"
+    ],
+    "must_not_show_sv": [
+      "Ingen hel nalle eller stor sängfilt",
+      "Text, logotyper eller dekorativ miljö"
+    ],
+    "contrast_terms_sv": [
+      "filt"
+    ],
+    "review_status": "draft",
+    "generation_enabled": true,
+    "generation_priority": -3,
+    "category": "kroppsliga behov",
+    "reference_conditioning": false,
+    "style_family": "color_focus_v1",
+    "composition_family": "close_readable_v1"
+  },
+  {
+    "id": "FSK_38_03",
+    "text_sv": "timglas",
+    "symbol_type": "object",
+    "meaning_sv": "Timglas där sand rinner genom en smal midja",
+    "visual_prompt_en": "One freestanding hourglass with two clear glass bulbs joined at a narrow waist, a thin stream of golden sand and a small pile below, held by two teal end caps.",
+    "must_show_sv": [
+      "Två glaskamrar och synlig sand som rinner mellan dem",
+      "Stort tydligt motiv med naturlig färg"
+    ],
+    "must_not_show_sv": [
+      "Inga siffror, visare eller digital display",
+      "Text, logotyper eller dekorativ miljö"
+    ],
+    "contrast_terms_sv": [
+      "klocka"
+    ],
+    "review_status": "draft",
+    "generation_enabled": true,
+    "generation_priority": -3,
+    "category": "tid",
+    "reference_conditioning": false,
+    "style_family": "color_focus_v1",
+    "composition_family": "close_readable_v1"
+  },
+  {
+    "id": "FSK_38_04",
+    "text_sv": "skohylla",
+    "symbol_type": "object",
+    "meaning_sv": "Låg hylla med plats för skor i hallen",
+    "visual_prompt_en": "One low two-tier wooden shoe rack with open horizontal slats, holding one pair of red shoes on the upper tier and one pair of blue shoes below. No wall or floor scenery.",
+    "must_show_sv": [
+      "Två låga öppna hyllplan med skor",
+      "Stort tydligt motiv med naturlig färg"
+    ],
+    "must_not_show_sv": [
+      "Ingen hallscen eller hög bokhylla",
+      "Text, logotyper eller dekorativ miljö"
+    ],
+    "contrast_terms_sv": [
+      "bokhylla"
+    ],
+    "review_status": "draft",
+    "generation_enabled": true,
+    "generation_priority": -3,
+    "category": "skolmiljö",
+    "reference_conditioning": false,
+    "style_family": "color_focus_v1",
+    "composition_family": "close_readable_v1"
+  },
+  {
+    "id": "FSK_38_05",
+    "text_sv": "stövelbricka",
+    "symbol_type": "object",
+    "meaning_sv": "Låg bricka som fångar vatten under blöta stövlar",
+    "visual_prompt_en": "One wide rectangular navy plastic boot tray with a raised rim and ribbed base. One pair of yellow rain boots sits at one side, with the other half of the tray clearly visible.",
+    "must_show_sv": [
+      "Låg vattentät bricka med upphöjd kant och ett par stövlar",
+      "Stort tydligt motiv med naturlig färg"
+    ],
+    "must_not_show_sv": [
+      "Inga hyllplan eller skåp",
+      "Text, logotyper eller dekorativ miljö"
+    ],
+    "contrast_terms_sv": [
+      "skohylla"
+    ],
+    "review_status": "draft",
+    "generation_enabled": true,
+    "generation_priority": -3,
+    "category": "skolmiljö",
+    "reference_conditioning": false,
+    "style_family": "color_focus_v1",
+    "composition_family": "close_readable_v1"
+  },
+  {
+    "id": "FSK_38_06",
+    "text_sv": "klädnypa",
+    "symbol_type": "object",
+    "meaning_sv": "Fjäderklämma som håller fast tvätt",
+    "visual_prompt_en": "One large turquoise spring clothespin, shown from the side in a slight three-quarter angle. Two matching jaws, finger grips and a visible silver coil spring in the middle.",
+    "must_show_sv": [
+      "Två käftar och en synlig spiralformad fjäder",
+      "Stort tydligt motiv med naturlig färg"
+    ],
+    "must_not_show_sv": [
+      "Inget papper, ingen hårklämma och ingen hel tvättlina",
+      "Text, logotyper eller dekorativ miljö"
+    ],
+    "contrast_terms_sv": [
+      "hårspänne"
+    ],
+    "review_status": "draft",
+    "generation_enabled": true,
+    "generation_priority": -3,
+    "category": "vardagsföremål",
+    "reference_conditioning": false,
+    "style_family": "color_focus_v1",
+    "composition_family": "close_readable_v1"
+  },
+  {
+    "id": "FSK_38_07",
+    "text_sv": "skohorn",
+    "symbol_type": "object",
+    "meaning_sv": "Redskap som hjälper hälen ner i skon",
+    "visual_prompt_en": "One long orange plastic shoehorn shown at an angle, with a slim handle, a hanging hole and a broad gently curved spoon-shaped end.",
+    "must_show_sv": [
+      "Långt handtag och bred böjd hälände",
+      "Stort tydligt motiv med naturlig färg"
+    ],
+    "must_not_show_sv": [
+      "Ingen skedskål eller klädkrok",
+      "Text, logotyper eller dekorativ miljö"
+    ],
+    "contrast_terms_sv": [
+      "sked"
+    ],
+    "review_status": "draft",
+    "generation_enabled": true,
+    "generation_priority": -3,
+    "category": "påklädning",
+    "reference_conditioning": false,
+    "style_family": "color_focus_v1",
+    "composition_family": "close_readable_v1"
+  },
+  {
+    "id": "FSK_38_08",
+    "text_sv": "kardborreband",
+    "symbol_type": "object",
+    "meaning_sv": "Två bandytor som fäster i varandra utan knut",
+    "visual_prompt_en": "One pair of short blue hook-and-loop fabric strips partly joined at one end and peeling apart at the other, showing one fuzzy surface and one visibly textured hook surface.",
+    "must_show_sv": [
+      "Två sammanfogade tygband med olika ytor",
+      "Stort tydligt motiv med naturlig färg"
+    ],
+    "must_not_show_sv": [
+      "Inget spänne, blixtlås eller klister",
+      "Text, logotyper eller dekorativ miljö"
+    ],
+    "contrast_terms_sv": [
+      "dragkedja"
+    ],
+    "review_status": "draft",
+    "generation_enabled": true,
+    "generation_priority": -3,
+    "category": "klädtillbehör",
+    "reference_conditioning": false,
+    "style_family": "color_focus_v1",
+    "composition_family": "close_readable_v1"
   }
 ]

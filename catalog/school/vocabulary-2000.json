@@ -43354,5 +43354,149 @@
     "composition_policy": null,
     "review_status": "editorial_draft",
     "frequency_claim": "editorial_school_supplement_not_frequency_rank"
+  },
+  {
+    "id": "FSK_38_01",
+    "text_sv": "sittunderlag",
+    "category": "utemiljö",
+    "entry_type": "concept",
+    "priority_tier": 0,
+    "editorial_order": 2241,
+    "meaning_sv": "Vikbart sittunderlag för utflykt",
+    "age_scope": [
+      "förskola"
+    ],
+    "brief_status": "generation_ready",
+    "generation_enabled": true,
+    "symbol_id": "FSK_38_01",
+    "composition_policy": null,
+    "review_status": "editorial_draft",
+    "frequency_claim": "editorial_school_supplement_not_frequency_rank"
+  },
+  {
+    "id": "FSK_38_02",
+    "text_sv": "snuttefilt",
+    "category": "kroppsliga behov",
+    "entry_type": "concept",
+    "priority_tier": 0,
+    "editorial_order": 2242,
+    "meaning_sv": "Liten mjuk snuttefilt med ett kaninhuvud i ena hörnet",
+    "age_scope": [
+      "förskola"
+    ],
+    "brief_status": "generation_ready",
+    "generation_enabled": true,
+    "symbol_id": "FSK_38_02",
+    "composition_policy": null,
+    "review_status": "editorial_draft",
+    "frequency_claim": "editorial_school_supplement_not_frequency_rank"
+  },
+  {
+    "id": "FSK_38_03",
+    "text_sv": "timglas",
+    "category": "tid",
+    "entry_type": "concept",
+    "priority_tier": 0,
+    "editorial_order": 2243,
+    "meaning_sv": "Timglas där sand rinner genom en smal midja",
+    "age_scope": [
+      "förskola"
+    ],
+    "brief_status": "generation_ready",
+    "generation_enabled": true,
+    "symbol_id": "FSK_38_03",
+    "composition_policy": null,
+    "review_status": "editorial_draft",
+    "frequency_claim": "editorial_school_supplement_not_frequency_rank"
+  },
+  {
+    "id": "FSK_38_04",
+    "text_sv": "skohylla",
+    "category": "skolmiljö",
+    "entry_type": "concept",
+    "priority_tier": 0,
+    "editorial_order": 2244,
+    "meaning_sv": "Låg hylla med plats för skor i hallen",
+    "age_scope": [
+      "förskola"
+    ],
+    "brief_status": "generation_ready",
+    "generation_enabled": true,
+    "symbol_id": "FSK_38_04",
+    "composition_policy": null,
+    "review_status": "editorial_draft",
+    "frequency_claim": "editorial_school_supplement_not_frequency_rank"
+  },
+  {
+    "id": "FSK_38_05",
+    "text_sv": "stövelbricka",
+    "category": "skolmiljö",
+    "entry_type": "concept",
+    "priority_tier": 0,
+    "editorial_order": 2245,
+    "meaning_sv": "Låg bricka som fångar vatten under blöta stövlar",
+    "age_scope": [
+      "förskola"
+    ],
+    "brief_status": "generation_ready",
+    "generation_enabled": true,
+    "symbol_id": "FSK_38_05",
+    "composition_policy": null,
+    "review_status": "editorial_draft",
+    "frequency_claim": "editorial_school_supplement_not_frequency_rank"
+  },
+  {
+    "id": "FSK_38_06",
+    "text_sv": "klädnypa",
+    "category": "vardagsföremål",
+    "entry_type": "concept",
+    "priority_tier": 0,
+    "editorial_order": 2246,
+    "meaning_sv": "Fjäderklämma som håller fast tvätt",
+    "age_scope": [
+      "förskola"
+    ],
+    "brief_status": "generation_ready",
+    "generation_enabled": true,
+    "symbol_id": "FSK_38_06",
+    "composition_policy": null,
+    "review_status": "editorial_draft",
+    "frequency_claim": "editorial_school_supplement_not_frequency_rank"
+  },
+  {
+    "id": "FSK_38_07",
+    "text_sv": "skohorn",
+    "category": "påklädning",
+    "entry_type": "concept",
+    "priority_tier": 0,
+    "editorial_order": 2247,
+    "meaning_sv": "Redskap som hjälper hälen ner i skon",
+    "age_scope": [
+      "förskola"
+    ],
+    "brief_status": "generation_ready",
+    "generation_enabled": true,
+    "symbol_id": "FSK_38_07",
+    "composition_policy": null,
+    "review_status": "editorial_draft",
+    "frequency_claim": "editorial_school_supplement_not_frequency_rank"
+  },
+  {
+    "id": "FSK_38_08",
+    "text_sv": "kardborreband",
+    "category": "klädtillbehör",
+    "entry_type": "concept",
+    "priority_tier": 0,
+    "editorial_order": 2248,
+    "meaning_sv": "Två bandytor som fäster i varandra utan knut",
+    "age_scope": [
+      "förskola"
+    ],
+    "brief_status": "generation_ready",
+    "generation_enabled": true,
+    "symbol_id": "FSK_38_08",
+    "composition_policy": null,
+    "review_status": "editorial_draft",
+    "frequency_claim": "editorial_school_supplement_not_frequency_rank"
   }
 ]
