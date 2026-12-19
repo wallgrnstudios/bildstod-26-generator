@@ -5207,6 +5207,50 @@
       "sha256": "1301df50c63e8ed028895876e63d5930728047b60f6394595cd345340444b866"
     },
     {
+      "concept_id": "FSK_38_04",
+      "label_sv": "skohylla",
+      "fingerprint": "fd2bd4e8065355b3c84ce6244f123b6982b2a13652763a67d003b2fa7578774e",
+      "prompt": "Create one isolated illustration: One low two-tier wooden shoe rack with open horizontal slats, holding one pair of red shoes on the upper tier and one pair of blue shoes below. No wall or floor scenery. Close product view: subject fills 80% of the frame, complete silhouette, narrow clear margins. Show identifying parts large. Colour illustration for children, fine clean outlines and soft shaded colour fills. Use the named material colours visibly across the subject, not just its outline. Keep only the background white; naturally white parts may stay white. No monochrome sketch. Show only the requested concept, with its essential identifying details large and readable. No decorative scene, no lettering or card border.",
+      "seed": 1003991907,
+      "negative_prompt": "",
+      "model": "black-forest-labs/FLUX.2-klein-4B",
+      "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+      "style_version": "symbol-white-0.13-arm512",
+      "background_model": "white",
+      "created_at": "2026-12-19T05:07:06.632946+00:00",
+      "license": null,
+      "model_license_url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+      "style_approved": false,
+      "reference_asset": "assets/pilot/illustration-v2/FSK_01_04-transparent.png",
+      "reference_sha256": "e789380753478bae5cd79028f4c3c16c1100a87c553bbf79966030d690e16d00",
+      "reference_conditioning": false,
+      "implementation": "diffusers-arm64",
+      "quantized_files": null,
+      "symbol_type": "object",
+      "meaning_sv": "Låg hylla med plats för skor i hallen",
+      "must_show_sv": [
+        "Två låga öppna hyllplan med skor",
+        "Stort tydligt motiv med naturlig färg"
+      ],
+      "must_not_show_sv": [
+        "Ingen hallscen eller hög bokhylla",
+        "Text, logotyper eller dekorativ miljö"
+      ],
+      "width": 512,
+      "height": 512,
+      "steps": 4,
+      "guidance_scale": 1.0,
+      "cpu_dtype": "bfloat16",
+      "status": "pending_review",
+      "transparency": {
+        "background": "white"
+      },
+      "render_seconds": 68.689,
+      "background_seconds": 0.0,
+      "elapsed_seconds": 68.738,
+      "sha256": "3c2056bc378d560103381685975e1176a9cb5d36a5761736865f469de8eb8357"
+    },
+    {
       "concept_id": "FSK_90_02",
       "label_sv": "gå",
       "fingerprint": "611ebd0f3a9a12775d8cb1da9cece196434d67ae038141108fda351df08adaee",
