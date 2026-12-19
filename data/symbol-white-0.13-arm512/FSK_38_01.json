@@ -33,6 +33,12 @@
   "steps": 4,
   "guidance_scale": 1.0,
   "cpu_dtype": "bfloat16",
-  "status": "failed",
-  "error_type": "InterruptedGeneration"
+  "status": "pending_review",
+  "transparency": {
+    "background": "white"
+  },
+  "render_seconds": 68.8,
+  "background_seconds": 0.0,
+  "elapsed_seconds": 68.842,
+  "sha256": "9a3fd58b42146ea0ed94dda45b627f1b94ad4ad8f622158f7571e0a376d9f81d"
 }
