@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T02:32:34.847940+00:00",
+  "checked_at": "2026-12-21T05:33:18.853584+00:00",
   "coverage": {
     "enabled": 985,
     "with_image": 985,
@@ -11,21 +11,21 @@
   },
   "workflows": {
     "Generate pilot candidates": {
-      "id": 50682778313,
+      "id": 50736010737,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-20T21:32:44Z",
-      "updated_at": "2026-12-20T21:33:15Z",
-      "html_url": "https://github.com/wallgrnstudios/bildstod-26-generator/actions/runs/50682778313",
-      "last_success_at": "2026-12-20T21:33:15Z"
+      "created_at": "2026-12-21T05:32:31Z",
+      "updated_at": "2026-12-21T05:33:05Z",
+      "html_url": "https://github.com/wallgrnstudios/bildstod-26-generator/actions/runs/50736010737",
+      "last_success_at": "2026-12-21T05:33:05Z"
     },
     "Suggest image metadata": {
-      "id": 50702933710,
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-21T00:45:14Z",
-      "updated_at": "2026-12-21T00:45:34Z",
-      "html_url": "https://github.com/wallgrnstudios/bildstod-26-generator/actions/runs/50702933710",
+      "id": 50736086834,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-21T05:33:06Z",
+      "updated_at": "2026-12-21T05:33:12Z",
+      "html_url": "https://github.com/wallgrnstudios/bildstod-26-generator/actions/runs/50736086834",
       "last_success_at": "2026-12-21T00:45:34Z"
     }
   },
